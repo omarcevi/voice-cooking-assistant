@@ -24,17 +24,18 @@ What you need:
 2. A Google Cloud project with billing turned on.
 3. **Headphones.** If the agent plays through speakers, it hears itself and interrupts itself.
 
-Time plan (60 minutes in total):
+Time plan (45 minutes in total):
 
 | Part | Time |
 |---|---|
+| Demo and how live agents work | 10 min |
 | Setup | 5 min |
-| Step 1 · Your first voice agent | 10 min |
-| Step 2 · Pick a voice (optional) | 5 min |
-| Step 3 · Tools | 12 min |
-| Step 4 · Photos and live camera | 10 min |
-| Step 5 · Your own server and Cloud Run | 13 min |
-| Production notes, clean-up | 5 min |
+| Step 1 · Your first voice agent | 7 min |
+| Step 2 · Pick a voice (optional) | 3 min |
+| Step 3 · Tools | 8 min |
+| Step 4 · Photos and live camera | 6 min |
+| Step 5 · Your own server and Cloud Run | 4 min |
+| Clean-up | 2 min |
 
 **How every step works:** you write the important code yourself.
 
@@ -481,7 +482,6 @@ gcloud projects delete PROJECT_ID
 ## Links
 
 - Code: [github.com/omarcevi/voice-cooking-assistant](https://github.com/omarcevi/voice-cooking-assistant)
-- Live demo: [omarcevi.dev/demos/voice-cooking-assistant](https://omarcevi.dev/demos/voice-cooking-assistant)
 - ADK live (bidi-streaming) docs: [adk.dev/live](https://adk.dev/live/)
 - ADK release notes: [github.com/google/adk-python/blob/main/CHANGELOG.md](https://github.com/google/adk-python/blob/main/CHANGELOG.md)
 - WebSockets on Cloud Run: [cloud.google.com/run/docs/triggering/websockets](https://cloud.google.com/run/docs/triggering/websockets)
