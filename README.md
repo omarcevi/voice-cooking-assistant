@@ -8,6 +8,10 @@ You talk to Sous Chef while you cook. It finds a recipe from what you have, read
 
 ## Quick start (Cloud Shell)
 
+[![Open in Cloud Shell](https://gstatic.com/cloudssh/images/open-btn.svg)](https://shell.cloud.google.com/cloudshell/editor?cloudshell_git_repo=https://github.com/omarcevi/voice-cooking-assistant.git&cloudshell_git_branch=main&cloudshell_tutorial=tutorial.md&cloudshell_workspace=.&show=ide%2Cterminal)
+
+The button clones the repo and opens the step-by-step tutorial in a side panel. Or by hand:
+
 ```bash
 git clone https://github.com/omarcevi/voice-cooking-assistant
 cd voice-cooking-assistant
