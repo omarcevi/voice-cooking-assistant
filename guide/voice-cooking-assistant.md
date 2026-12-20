@@ -124,7 +124,7 @@ uv run adk web --port 8080 --allow_origins "*"
 
 **Talk, don't type.** `gemini-3.8-live` only works in a live session. If you type a message and press Enter you get `gemini-3.8-live is not supported in the generateContent API`.
 
-`--allow_origins "*"` is needed: without it, ADK 2.17 rejects requests from the Web Preview address. Only you can reach your Web Preview.
+`--allow_origins "*"` is needed: without it, ADK 2.17 rejects requests from the Web Preview address. It also turns off ADK's check on which other websites may call the dev server. That's acceptable for a short-lived Cloud Shell preview whose address only you know; stop `adk web` when you're done, and never use `"*"` on a server other people can reach.
 
 ### Say to the agent
 
