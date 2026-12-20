@@ -1,0 +1,83 @@
+<!doctype html>
+<html lang="tr">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <meta name="theme-color" content="#0b57d0">
+  <title>Sous Chef · Sesli Mutfak Asistanı</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Google+Sans+Flex:opsz,wght@6..144,400..700&display=swap">
+  <link rel="stylesheet" href="/static/style.css?v=7">
+</head>
+<body>
+  <svg width="0" height="0" style="position:absolute" aria-hidden="true">
+    <symbol id="i-mic" viewBox="0 0 24 24"><rect x="9" y="3" width="6" height="11" rx="3"/><path d="M5 11a7 7 0 0 0 14 0M12 18v3"/></symbol>
+    <symbol id="i-stop" viewBox="0 0 24 24"><rect x="6.5" y="6.5" width="11" height="11" rx="2.5" fill="currentColor" stroke="none"/></symbol>
+    <symbol id="i-photo" viewBox="0 0 24 24"><rect x="3" y="5" width="18" height="14" rx="2.5"/><circle cx="9" cy="10" r="1.6"/><path d="M4 18l5-5 4 4 3-3 4 4"/></symbol>
+    <symbol id="i-camera" viewBox="0 0 24 24"><path d="M3 8.5h3.8L8.6 6h6.8l1.8 2.5H21V19H3z"/><circle cx="12" cy="13.2" r="3.4"/></symbol>
+    <symbol id="i-flip" viewBox="0 0 24 24"><path d="M4 12a8 8 0 0 1 13.7-5.6L20 9M20 4v5h-5M20 12a8 8 0 0 1-13.7 5.6L4 15M4 20v-5h5"/></symbol>
+    <symbol id="i-mic-off" viewBox="0 0 24 24"><path d="M15 10V6a3 3 0 0 0-5.8-1.1M9 9v2a3 3 0 0 0 4.6 2.5M5 11a7 7 0 0 0 11 5.7M19 11a7 7 0 0 1-.6 2.8M12 18v3M4 4l16 16"/></symbol>
+    <symbol id="i-close" viewBox="0 0 24 24"><path d="M6 6l12 12M18 6L6 18"/></symbol>
+  </svg>
+
+  <main class="app">
+    <section class="sheet" id="sheet" aria-live="polite">
+      <div class="sheet-meta" id="sheet-meta">Sous Chef</div>
+      <h1 class="sheet-title" id="sheet-title">Elindekileri söyle, birlikte pişirelim.</h1>
+      <p class="sheet-next" id="sheet-next">Örnek: “Yumurta, domates ve biber var. Ne yapabilirim?”</p>
+      <div class="sheet-choices" id="choices" hidden></div>
+      <p class="sheet-allergen" id="allergen" hidden></p>
+    </section>
+
+    <nav class="route" id="route" aria-label="Tarif adımları" hidden>
+      <ol class="stations" id="stations"></ol>
+      <div class="route-ends"><span>Hazırlık</span><span>Servis</span></div>
+    </nav>
+
+    <section class="timers" id="timers" aria-label="Zamanlayıcılar" aria-live="polite"></section>
+
+    <aside class="side">
+      <div class="camera-box" id="camera-box" hidden>
+        <video id="preview" playsinline muted></video>
+        <span class="live-chip"><i aria-hidden="true"></i>Canlı · saniyede 1 kare</span>
+        <button class="flip" id="flip" type="button" aria-label="Kamerayı çevir" hidden><svg class="ico"><use href="#i-flip"/></svg></button>
+      </div>
+      <section class="chat" aria-label="Konuşma geçmişi">
+        <h2 class="chat-title">Konuşma</h2>
+        <div class="captions" id="captions" aria-live="polite"></div>
+      </section>
+    </aside>
+
+    <footer class="notes">
+      <p>Alerji bilgileri yalnızca rehberdir; etiketleri mutlaka kontrol et.</p>
+      <p>Ses, fotoğraf ve kamera görüntüleri kaydedilmez; yalnızca konuşma sırasında modele iletilir. Kulaklık takarsan asistan kendi sesini duymaz.</p>
+    </footer>
+  </main>
+
+  <div class="dock">
+    <div class="voice">
+      <div class="dots" id="dots" data-state="idle" aria-hidden="true"><i></i><i></i><i></i><i></i></div>
+      <p class="status" id="status" role="status">Başlamak için dokun</p>
+    </div>
+    <div class="keys">
+      <label class="key" id="photo-label" aria-disabled="true" title="Fotoğraf gönder">
+        <input id="photo" type="file" accept="image/*" disabled>
+        <svg class="ico"><use href="#i-photo"/></svg><span class="sr">Fotoğraf gönder</span>
+      </label>
+      <button class="mic" id="mic" type="button" aria-label="Konuşmayı başlat">
+        <svg class="ico on-open"><use href="#i-mic"/></svg>
+        <svg class="ico on-muted"><use href="#i-mic-off"/></svg>
+      </button>
+      <button class="key" id="camera" type="button" disabled aria-pressed="false" title="Kamera">
+        <svg class="ico"><use href="#i-camera"/></svg><span class="sr" id="camera-text">Kamerayı aç</span>
+      </button>
+      <button class="key end" id="end" type="button" hidden title="Konuşmayı bitir">
+        <svg class="ico"><use href="#i-stop"/></svg><span class="sr">Konuşmayı bitir</span>
+      </button>
+    </div>
+  </div>
+
+  <script type="module" src="/static/app.js?v=6"></script>
+</body>
+</html>

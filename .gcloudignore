@@ -1,0 +1,12 @@
+# What `gcloud run deploy --source .` uploads. Without this file gcloud uses .gitignore.
+.git/
+.venv/
+__pycache__/
+*.pyc
+.env
+lab/
+tests/
+docs/
+scripts/
+.github/
+.adk/

@@ -1,0 +1,8 @@
+.env
+lab/env.yaml
+.venv/
+__pycache__/
+*.pyc
+*.wav
+*.pcm
+.adk/

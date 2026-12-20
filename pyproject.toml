@@ -1,0 +1,22 @@
+[project]
+name = "voice-cooking-assistant"
+version = "0.1.0"
+description = "Voice cooking assistant built with ADK and the Gemini Live API (Virtual DevFest Türkiye 2026 workshop)"
+requires-python = ">=3.11,<3.14"
+dependencies = [
+    "google-adk==2.17.1",
+]
+
+[dependency-groups]
+dev = [
+    "httpx>=0.29.0",
+    "pytest",
+    "pytest-asyncio",
+]
+
+[tool.pytest.ini_options]
+pythonpath = ["."]
+asyncio_mode = "auto"
+
+[tool.uv]
+package = false
